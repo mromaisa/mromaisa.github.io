@@ -1,0 +1,12 @@
+---
+import Base from '../../Base.astro';
+import { projects } from '../../lib/projects.js';
+export const getStaticPaths = () => projects.filter(p => p.featured).map(p => ({ params: { name: p.name }, props: { p } }));
+const { p } = Astro.props;
+const parts = [['Problem', p.problem], ['Approach', p.solution], ['My contribution', p.contribution], ['Key decision', p.decision], ['Current limitations', p.limitations]];
+---
+<Base title={`${p.title} | Romaisa Majid`}>
+<h1>{p.title}</h1><p class="meta">{p.tags.join(', ')}</p>
+{parts.filter(x => x[1]).map(([h, t]) => <><h2>{h}</h2><p>{t}</p></>)}
+<p>{p.repo && <a class="btn" href={p.repo}>View code</a>}{p.demo && <a class="btn" href={p.demo}>Open demo</a>}</p>
+</Base>

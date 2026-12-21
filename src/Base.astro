@@ -1,0 +1,34 @@
+---
+const { title = 'Romaisa Majid' } = Astro.props;
+---
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="Romaisa Majid, Computer Science student at UET Taxila. Backend, systems and security projects.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono&display=swap">
+<script is:inline>try{document.documentElement.dataset.theme=localStorage.theme||'dark'}catch{}</script>
+</head><body>
+<nav><div><a href="/">Romaisa Majid</a><span><a href="/#projects">Projects</a><a href="/#about">About</a><a href="/#contact">Contact</a><button id="t">Theme</button></span></div></nav>
+<main><slot /></main>
+<footer id="contact"><h2>Contact</h2><p><a href="mailto:romaisam2006@gmail.com">romaisam2006@gmail.com</a></p>
+<p><a href="https://github.com/mromaisa">GitHub</a> <a href="https://www.linkedin.com/in/romaisa-majid">LinkedIn</a></p></footer>
+<script is:inline>t.onclick=()=>{const d=document.documentElement,n=d.dataset.theme==='light'?'dark':'light';d.dataset.theme=n;try{localStorage.theme=n}catch{}}</script>
+</body></html>
+<style is:global>
+:root{--bg:#1b1e22;--fg:#e8e6e1;--mute:#a7abb0;--line:#353a40;--a:#4fc3b4;color-scheme:dark}
+:root[data-theme=light]{--bg:#f7f6f2;--fg:#1e2226;--mute:#555c63;--line:#d8d6cf;--a:#0b6e63;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 Inter,system-ui,sans-serif;overflow-wrap:anywhere}
+a{color:var(--a)}:focus-visible{outline:2px solid var(--a);outline-offset:3px}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line)}
+nav div,main,footer{max-width:900px;margin:auto;padding:0 20px}
+nav div{display:flex;flex-wrap:wrap;justify-content:space-between;padding-block:12px}nav span{display:flex;gap:16px}nav a{text-decoration:none}
+h1{font-size:2.2rem;margin:56px 0 8px}h2{margin:64px 0 20px}h3{margin:0}
+section,footer{scroll-margin-top:70px}footer{padding-block:0 48px}
+.btn,button,input,select{font:inherit;color:var(--fg);background:none;border:1px solid var(--line);border-radius:6px;padding:4px 12px}
+.btn{color:var(--a);text-decoration:none;display:inline-block;margin:0 8px 8px 0;transition:border-color .2s}.btn:hover{border-color:var(--a)}
+option{background:var(--bg)}
+.card{border:1px solid var(--line);border-radius:10px;padding:24px;margin-bottom:20px}
+.row{border-top:1px solid var(--line);padding:14px 0}[hidden]{display:none}
+.meta{font:13px 'JetBrains Mono',monospace;color:var(--mute)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>

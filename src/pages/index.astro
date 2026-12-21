@@ -1,0 +1,38 @@
+---
+import Base from '../Base.astro';
+import { projects } from '../lib/projects.js';
+const featured = projects.filter(p => p.featured), rest = projects.filter(p => !p.featured);
+const cats = [...new Set(rest.map(p => p.category))].sort();
+---
+<Base>
+<h1>Romaisa Majid</h1>
+<p>Computer Science student at UET Taxila, focused on backend and systems work with a strong interest in security.</p>
+<a class="btn" href="https://github.com/mromaisa">GitHub</a><a class="btn" href="https://www.linkedin.com/in/romaisa-majid">LinkedIn</a><a class="btn" href="mailto:romaisam2006@gmail.com">Email</a><a class="btn" href="/resume.pdf" download>Resume</a>
+<section id="projects"><h2>Featured projects</h2>
+{featured.map(p => <article class="card"><h3><a href={`/projects/${p.name}/`}>{p.title}</a></h3>
+<p class="meta">{[...p.tags, p.status].filter(Boolean).join(', ')}</p>
+{p.problem && <p>{p.problem}</p>}<p>{p.description}</p>
+{p.repo && <a href={p.repo}>View code</a>} {p.demo && <a href={p.demo}>Open demo</a>}</article>)}
+</section>
+<section><h2>All other projects</h2>
+<input id="q" type="search" placeholder="Search projects" aria-label="Search projects"> <select id="c" aria-label="Category"><option value="">All categories</option>{cats.map(c => <option>{c}</option>)}</select>
+{rest.map(p => <div class="row" data-cat={p.category}>{p.repo ? <a href={p.repo}>{p.title}</a> : p.title} <span class="meta">{p.tags.join(', ')}</span><div>{p.description}</div></div>)}
+<p id="none" hidden>No projects match. Try another search or category.</p></section>
+<section id="about"><h2>About</h2>
+<p>I work mainly with Python and FastAPI, and have also programmed in C and C++.</p>
+<h3>Education</h3><p>BS Computer Science, UET Taxila, expected 2028. CGPA 3.91/4.00.</p>
+<h3>Experience and leadership (2025)</h3><p>Assistant Director, UET Media Club.<br>PR and Sponsorship Intern, KAAR-E-KAMAL.</p>
+<h3>Certifications (2025)</h3><ul><li>Crash Course on Python, Google / Coursera</li><li>Hands-on Introduction to Linux Commands and Scripting, IBM / Coursera</li><li>HCIA-Datacom V1.0, Huawei ICT Academy</li><li>Computer Networking, Huawei ICT Academy</li></ul></section>
+</Base>
+<script>
+const q = document.querySelector('#q'), c = document.querySelector('#c');
+function filter() {
+  let n = 0;
+  document.querySelectorAll('.row').forEach(r => {
+    r.hidden = !(r.textContent.toLowerCase().includes(q.value.toLowerCase()) && (!c.value || r.dataset.cat === c.value));
+    if (!r.hidden) n++;
+  });
+  document.querySelector('#none').hidden = n > 0;
+}
+q.oninput = c.onchange = filter;
+</script>

@@ -1,0 +1,63 @@
+# Your text overrides GitHub. Fields: featured, hidden, show (unhide a fork),
+# order, title, category, status, description, problem, solution,
+# contribution, decision, limitations, tags, demo, repo.
+# Empty fields are not shown.
+Crop_Advisory:
+  featured: true
+  order: 1
+  title: Crop Advisory (FastAPI)
+  category: Backend
+  problem: Crop choice depends on the soil and weather of a particular farm.
+  solution: A FastAPI backend that works from soil profiles and regional weather, with a SQL Server database and an AI module.
+  tags: [Python, FastAPI, SQL Server]
+  contribution: ""
+  decision: ""
+  limitations: ""
+ai-resume:
+  featured: true
+  order: 2
+  title: AI Resume Tailoring System
+  category: Backend
+  problem: A resume needs to match each job description.
+  solution: A semester project that generates tailored resumes from uploaded documents. Built with wajihamajid as part of a team.
+  contribution: Backend developer. I designed the relational schema for users, documents, evidence items, job descriptions and resumes, and defined the API with the team.
+  tags: [Python, FastAPI]
+  repo: ""
+  decision: ""
+  limitations: ""
+Dihari-Proof:
+  featured: true
+  order: 3
+  title: Dihari Proof
+  category: Security
+  status: Hackathon project
+  problem: Daily-wage workers need a wage record that can't be quietly changed.
+  solution: An offline-first web app where the employer's phone signs each entry and the worker's phone verifies and stores it. Built by a team in 13 hours for Softcom '27 (Jugaad 2.0).
+  tags: [JavaScript, ECDSA, SHA-256, IndexedDB]
+  contribution: ""
+  decision: ""
+  limitations: ""
+WAARS_AVR:
+  featured: true
+  order: 4
+  title: WAARS
+  category: Systems
+  problem: An embedded device needs to react when an expected heartbeat stops.
+  solution: An AVR assembly state machine on the ATmega32 that moves from idle to warning to lockout, driven by interrupts and timers.
+  tags: [AVR Assembly, ATmega32]
+  contribution: ""
+  decision: ""
+  limitations: ""
+Crop-Advisory-System: {category: Backend, description: Flask and SQL Server version of the crop advisory system.}
+Basic-Shell: {category: Systems, description: A UNIX-style shell in C with process creation, background execution and pipelines.}
+LAN_Chat: {category: Systems}
+Google-mini-search-engine: {show: true, category: Systems}
+Network_Simulator: {category: Systems}
+penetration_testing: {category: Security}
+cyber_startup: {category: Security}
+CNN_MNIST_Model: {category: AI/ML}
+NLP_Model: {category: AI/ML}
+Crop_Recommendation_model_training: {category: AI/ML}
+BashScripts: {hidden: true}
+mromaisa: {hidden: true}
+llvm-project: {hidden: true}

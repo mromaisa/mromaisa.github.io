@@ -1,0 +1,258 @@
+[
+ {
+  "name": "Bash-Scripting",
+  "description": "In this repository i practice different programs in bash language thus utilizes the power of automation and scripting",
+  "language": null,
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/mromaisa/Bash-Scripting",
+  "homepage": null,
+  "topics": [],
+  "pushed_at": "2026-04-09T15:26:10Z"
+ },
+ {
+  "name": "BashScripts",
+  "description": "Bash-Scripting In this repository i practice different programs in bash language thus utilizes the power of automation and scripting",
+  "language": "Shell",
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/mromaisa/BashScripts",
+  "homepage": null,
+  "topics": [],
+  "pushed_at": "2026-04-09T15:32:02Z"
+ },
+ {
+  "name": "Basic-Shell",
+  "description": "This a basic shell simulation programmed in C++. The simulation relays the concepts of process forking , exec , background and foreground processes with process cleanup to avoid memory leakage",
+  "language": "C",
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/mromaisa/Basic-Shell",
+  "homepage": null,
+  "topics": [],
+  "pushed_at": "2025-09-12T17:42:22Z"
+ },
+ {
+  "name": "CNN_MNIST_Model",
+  "description": "The CNN model is used to train a mnist dataset to understand neural network and image processing in depth.",
+  "language": "Jupyter Notebook",
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/mromaisa/CNN_MNIST_Model",
+  "homepage": null,
+  "topics": [],
+  "pushed_at": "2026-09-08T11:26:50Z"
+ },
+ {
+  "name": "code_with_cpp",
+  "description": "My short projects in cpp programming languages including ranges of topics from oops ,file handling to simple loops based projects",
+  "language": "C++",
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/mromaisa/code_with_cpp",
+  "homepage": null,
+  "topics": [],
+  "pushed_at": "2025-05-11T08:11:08Z"
+ },
+ {
+  "name": "Crop-Advisory-System",
+  "description": "Weather-Based Crop Advisory System is a data-driven platform that analyzes weather conditions, soil characteristics, and crop requirements to generate crop suitability recommendations using a relational database and Flask backend.",
+  "language": "Python",
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/mromaisa/Crop-Advisory-System",
+  "homepage": null,
+  "topics": [],
+  "pushed_at": "2026-06-24T19:46:43Z"
+ },
+ {
+  "name": "Crop_Advisory",
+  "description": "This is a backend framework fastapi implementation of the project crop advisory based on soil profile and weather conditions of the region along with the integration of the ai module",
+  "language": "HTML",
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/mromaisa/Crop_Advisory",
+  "homepage": null,
+  "topics": [],
+  "pushed_at": "2026-12-14T14:13:01Z"
+ },
+ {
+  "name": "Crop_Recommendation_model_training",
+  "description": "Model Training using machine learning algorithm (to be decided) for crop recommendation system (univariate/multivariate) using parameters i-e N, K, P, rainfall, humidity, ph and predict the crop in the label category.",
+  "language": "Jupyter Notebook",
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/mromaisa/Crop_Recommendation_model_training",
+  "homepage": null,
+  "topics": [],
+  "pushed_at": "2026-08-19T18:42:35Z"
+ },
+ {
+  "name": "cyber_startup",
+  "description": "This repository is my repo where i would initiate my every project in cyber related stuff and cryptographic projects",
+  "language": "C",
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/mromaisa/cyber_startup",
+  "homepage": null,
+  "topics": [],
+  "pushed_at": "2025-04-28T16:32:51Z"
+ },
+ {
+  "name": "Dihari-Proof",
+  "description": "Offline-first, tamper-evident daily wage ledger PWA for workers and employers in Pakistan using Web Crypto (ECDSA P-256), SHA-256 hash chains, QR codes, and IndexedDB",
+  "language": "JavaScript",
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/mromaisa/Dihari-Proof",
+  "homepage": "https://dihari-proof.vercel.app",
+  "topics": [],
+  "pushed_at": "2026-12-05T02:07:01Z"
+ },
+ {
+  "name": "EpicQuest",
+  "description": "EpicQuest is a gaming website that builts on technologies HTML, CSS and Bootstrap. This projects main aim was to build an interactive and attractive frontend for a gaminig  ",
+  "language": "HTML",
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/mromaisa/EpicQuest",
+  "homepage": null,
+  "topics": [],
+  "pushed_at": "2025-04-26T06:07:55Z"
+ },
+ {
+  "name": "Google-mini-search-engine",
+  "description": "DSA LAB PROJECT",
+  "language": null,
+  "fork": true,
+  "archived": false,
+  "html_url": "https://github.com/mromaisa/Google-mini-search-engine",
+  "homepage": null,
+  "topics": [],
+  "pushed_at": "2026-01-04T05:15:59Z"
+ },
+ {
+  "name": "home_lab_toolkit",
+  "description": "This is my home lab tool which is used to monitor basic health logs services and networks of my systems.",
+  "language": "Python",
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/mromaisa/home_lab_toolkit",
+  "homepage": null,
+  "topics": [],
+  "pushed_at": "2026-09-20T16:47:33Z"
+ },
+ {
+  "name": "http-server-codecrafter",
+  "description": null,
+  "language": "C++",
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/mromaisa/http-server-codecrafter",
+  "homepage": null,
+  "topics": [],
+  "pushed_at": "2025-10-23T08:41:04Z"
+ },
+ {
+  "name": "LAN_Chat",
+  "description": "This project uses cpp socket programming api to create a lan chat application where same network clients can communicate using server and the server broadcast this using to other clients list",
+  "language": "C",
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/mromaisa/LAN_Chat",
+  "homepage": null,
+  "topics": [],
+  "pushed_at": "2025-12-01T03:36:49Z"
+ },
+ {
+  "name": "llvm-project",
+  "description": "The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.",
+  "language": null,
+  "fork": true,
+  "archived": false,
+  "html_url": "https://github.com/mromaisa/llvm-project",
+  "homepage": "http://llvm.org",
+  "topics": [],
+  "pushed_at": "2025-01-17T11:45:03Z"
+ },
+ {
+  "name": "mromaisa",
+  "description": "Config files for my GitHub profile.",
+  "language": null,
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/mromaisa/mromaisa",
+  "homepage": "https://github.com/mromaisa",
+  "topics": [
+   "config",
+   "github-config"
+  ],
+  "pushed_at": "2023-09-29T02:56:35Z"
+ },
+ {
+  "name": "MySigns",
+  "description": "Every child deserves a voice\u2014even before learning formal signs. My Signs is an AAC tool for deaf children who haven't yet learned regional sign language. It turns their natural gestures and home signs into a shared visual language, helping families and teachers understand them instantly while bridging the gap to formal sign language.",
+  "language": "TypeScript",
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/mromaisa/MySigns",
+  "homepage": "https://my-signs-ashen.vercel.app",
+  "topics": [],
+  "pushed_at": "2026-12-18T20:33:49Z"
+ },
+ {
+  "name": "Network_Simulator",
+  "description": "Developed a network packet traffic simulation to model communication between nodes over a virtual network. Implemented packet logging and basic analysis to observe traffic patterns.",
+  "language": null,
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/mromaisa/Network_Simulator",
+  "homepage": null,
+  "topics": [],
+  "pushed_at": "2026-04-09T15:07:39Z"
+ },
+ {
+  "name": "NLP_Model",
+  "description": "A practice module to display the demonstration of training of an nlp model using tf-idf and naive bayes",
+  "language": "Jupyter Notebook",
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/mromaisa/NLP_Model",
+  "homepage": null,
+  "topics": [],
+  "pushed_at": "2026-09-15T17:29:34Z"
+ },
+ {
+  "name": "penetration_testing",
+  "description": null,
+  "language": null,
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/mromaisa/penetration_testing",
+  "homepage": null,
+  "topics": [],
+  "pushed_at": "2026-10-01T18:23:06Z"
+ },
+ {
+  "name": "recipe-page-using-html-and-css",
+  "description": null,
+  "language": "HTML",
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/mromaisa/recipe-page-using-html-and-css",
+  "homepage": null,
+  "topics": [],
+  "pushed_at": "2024-09-17T12:05:50Z"
+ },
+ {
+  "name": "WAARS_AVR",
+  "description": "This repository contains an AVR Assembly\u2013based project demonstrating the implementation of a Watchdog Timer and a Finite State Machine (FSM). The project highlights how these mechanisms enhance the security and reliability of hardcoded embedded devices.",
+  "language": "Assembly",
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/mromaisa/WAARS_AVR",
+  "homepage": null,
+  "topics": [],
+  "pushed_at": "2026-09-18T09:04:41Z"
+ }
+]
