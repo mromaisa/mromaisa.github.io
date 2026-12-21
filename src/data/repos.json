@@ -190,8 +190,19 @@
   "pushed_at": "2023-09-29T02:56:35Z"
  },
  {
+  "name": "mromaisa.github.io",
+  "description": null,
+  "language": "Astro",
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/mromaisa/mromaisa.github.io",
+  "homepage": null,
+  "topics": [],
+  "pushed_at": "2026-12-21T11:56:56Z"
+ },
+ {
   "name": "MySigns",
-  "description": "Every child deserves a voice\u2014even before learning formal signs. My Signs is an AAC tool for deaf children who haven't yet learned regional sign language. It turns their natural gestures and home signs into a shared visual language, helping families and teachers understand them instantly while bridging the gap to formal sign language.",
+  "description": "Every child deserves a voice—even before learning formal signs. My Signs is an AAC tool for deaf children who haven't yet learned regional sign language. It turns their natural gestures and home signs into a shared visual language, helping families and teachers understand them instantly while bridging the gap to formal sign language.",
   "language": "TypeScript",
   "fork": false,
   "archived": false,
@@ -246,7 +257,7 @@
  },
  {
   "name": "WAARS_AVR",
-  "description": "This repository contains an AVR Assembly\u2013based project demonstrating the implementation of a Watchdog Timer and a Finite State Machine (FSM). The project highlights how these mechanisms enhance the security and reliability of hardcoded embedded devices.",
+  "description": "This repository contains an AVR Assembly–based project demonstrating the implementation of a Watchdog Timer and a Finite State Machine (FSM). The project highlights how these mechanisms enhance the security and reliability of hardcoded embedded devices.",
   "language": "Assembly",
   "fork": false,
   "archived": false,
