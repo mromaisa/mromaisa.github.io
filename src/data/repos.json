@@ -33,6 +33,17 @@
   "pushed_at": "2025-09-12T17:42:22Z"
  },
  {
+  "name": "CareerSync",
+  "description": null,
+  "language": null,
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/mromaisa/CareerSync",
+  "homepage": null,
+  "topics": [],
+  "pushed_at": "2026-12-23T11:28:48Z"
+ },
+ {
   "name": "CNN_MNIST_Model",
   "description": "The CNN model is used to train a mnist dataset to understand neural network and image processing in depth.",
   "language": "Jupyter Notebook",
@@ -198,7 +209,7 @@
   "html_url": "https://github.com/mromaisa/mromaisa.github.io",
   "homepage": null,
   "topics": [],
-  "pushed_at": "2026-12-22T10:18:59Z"
+  "pushed_at": "2026-12-23T10:08:44Z"
  },
  {
   "name": "MySigns",
@@ -254,6 +265,17 @@
   "homepage": null,
   "topics": [],
   "pushed_at": "2024-09-17T12:05:50Z"
+ },
+ {
+  "name": "ShiftHandover-Guard",
+  "description": null,
+  "language": null,
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/mromaisa/ShiftHandover-Guard",
+  "homepage": null,
+  "topics": [],
+  "pushed_at": "2026-12-23T11:31:05Z"
  },
  {
   "name": "WAARS_AVR",
