@@ -44,6 +44,30 @@
   "pushed_at": "2026-12-23T11:28:48Z"
  },
  {
+  "name": "Clinical-Data-Platform",
+  "description": "Build a pipeline that turns raw patient records into one clean, private dataset that researchers can query.",
+  "language": "Python",
+  "fork": false,
+  "archived": false,
+  "html_url": "https://github.com/mromaisa/Clinical-Data-Platform",
+  "homepage": "",
+  "topics": [
+   "data-analysis",
+   "data-engineering",
+   "database",
+   "dataset",
+   "duckdb",
+   "fastapi",
+   "pytest",
+   "python",
+   "python3",
+   "sqlite",
+   "sqlite-database",
+   "uvicorn"
+  ],
+  "pushed_at": "2026-12-28T09:20:38Z"
+ },
+ {
   "name": "CNN_MNIST_Model",
   "description": "The CNN model is used to train a mnist dataset to understand neural network and image processing in depth.",
   "language": "Jupyter Notebook",
@@ -209,7 +233,7 @@
   "html_url": "https://github.com/mromaisa/mromaisa.github.io",
   "homepage": null,
   "topics": [],
-  "pushed_at": "2026-12-26T10:05:34Z"
+  "pushed_at": "2026-12-27T10:22:02Z"
  },
  {
   "name": "MySigns",
